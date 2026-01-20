@@ -1,5 +1,5 @@
 [project]
-name = "crop-world"
+name = "crop_world"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
